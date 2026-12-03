@@ -1,9 +1,9 @@
 dependencies:
 - name: redis
   repository: https://groundhog2k.github.io/helm-charts/
-  version: 2.5.1
+  version: 2.5.2
 - name: couchdb
   repository: https://apache.github.io/couchdb-helm
   version: 4.6.3
-digest: sha256:3124667b10e706ab3f4c3bb706eb6fbbf64b1f3685f8a9185be55c4b596c9ddf
-generated: "2026-11-23T19:32:28.411210805Z"
+digest: sha256:761ebab3c73ed87ccac3f3cb890bf7fbbc4d64716408a2b12976bc635f2d95e3
+generated: "2026-12-02T21:14:41.251659815Z"
